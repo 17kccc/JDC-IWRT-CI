@@ -47,7 +47,7 @@ UPDATE_PACKAGE() {
 
 # UPDATE_PACKAGE "包名" "项目地址" "项目分支" "pkg，可选，从大杂烩中单独提取包名插件"
 UPDATE_PACKAGE "mosdns" "sbwml/luci-app-mosdns" "v5"
-#UPDATE_PACKAGE "passwall2" "Openwrt-Passwall/openwrt-passwall2" "main" "pkg"
+UPDATE_PACKAGE "passwall2" "Openwrt-Passwall/openwrt-passwall2" "main" "pkg"
 #UPDATE_PACKAGE "luci-app-upnp" "VIKINGYFY/packages" "main" "pkg"
 #UPDATE_PACKAGE "miniupnpd" "VIKINGYFY/packages" "main" "pkg"
 
